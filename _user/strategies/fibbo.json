@@ -36,20 +36,20 @@
       "sell_stoch_osc": 32
     },
     "protection": {
-      "cooldown_lookback": 0,
+      "cooldown_lookback": 1,
       "lookback_period_candles": 90,
-      "low_profit_trade_limit": 0,
-      "max_drawdown_trade_limit": 21,
-      "stop_duration_candles": 166,
-      "trade_limit": 8,
-      "use_low_profit": false,
+      "low_profit_trade_limit": 50,
+      "max_drawdown_trade_limit": 5,
+      "stop_duration_candles": 130,
+      "trade_limit": 3,
+      "use_low_profit": true,
       "use_max_drawdown_protection": false,
       "use_stop_protection": false
     },
     "max_open_trades": {
-      "max_open_trades": -1
+      "max_open_trades": 10
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-07-17 12:13:35.461353+00:00"
+  "export_time": "2025-07-17 13:32:20.795029+00:00"
 }
