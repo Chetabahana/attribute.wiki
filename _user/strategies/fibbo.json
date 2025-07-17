@@ -10,8 +10,11 @@
     "stoploss": {
       "stoploss": -0.187
     },
-    "max_open_trades": {
-      "max_open_trades": 7
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.147,
+      "trailing_stop_positive_offset": 0.213,
+      "trailing_only_offset_is_reached": true
     },
     "buy": {
       "buy_additional_indicator": "STOCHRSI, TTM",
@@ -43,13 +46,10 @@
       "use_max_drawdown_protection": false,
       "use_stop_protection": false
     },
-    "trailing": {
-      "trailing_stop": true,
-      "trailing_stop_positive": 0.013,
-      "trailing_stop_positive_offset": 0.064,
-      "trailing_only_offset_is_reached": true
+    "max_open_trades": {
+      "max_open_trades": -1
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-07-17 11:01:51.742939+00:00"
+  "export_time": "2025-07-17 12:13:35.461353+00:00"
 }
